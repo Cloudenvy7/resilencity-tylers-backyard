@@ -8,3 +8,7 @@ All of Andrew's concepts are on the [devhouse concept map](https://github.com/Cl
 
 - [devhouse Snow Globe Initiative](https://github.com/Cloudenvy7/devhouse/blob/main/concepts/snow_globe_initiative/README.md) and [Decision Rehearsal Engine](https://github.com/Cloudenvy7/devhouse/blob/main/concepts/decision_rehearsal_engine/README.md): the backyard as a playable twin
 - [re-filamentfarms](https://github.com/Cloudenvy7/re-filamentfarms): the real circular loop the game plays
+
+## Related concept writeup
+
+[PlanScape and the Snow Globe Initiative](https://github.com/Cloudenvy7/devhouse/blob/main/concepts/snow_globe_initiative/PlanScape_and_the_Snow_Globe_Initiative.md) connects the property model, feasibility studies, circularity and operating handoffs.
